@@ -103,6 +103,16 @@ Or without Docker:
 npm run dev:api
 ```
 
+## Install from npm
+
+The core library is published to npm under your scope:
+
+```bash
+npm install @votax572002/hubspot-geo-core
+```
+
+npm: https://www.npmjs.com/package/@votax572002/hubspot-geo-core
+
 ## Commands (repo root)
 
 ```bash
