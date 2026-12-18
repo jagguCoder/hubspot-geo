@@ -3,6 +3,27 @@
     "version": "0.1.0",
     "private": true,
     "description": "India-first HubSpot Geo monorepo (Jammu MVP)",
+    "homepage": "https://github.com/jagguCoder/hubspot-geo#readme",
+    "bugs": "https://github.com/jagguCoder/hubspot-geo/issues",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/jagguCoder/hubspot-geo.git"
+    },
+    "keywords": [
+        "geospatial",
+        "serviceability",
+        "hub",
+        "resolve",
+        "haversine",
+        "jammu",
+        "india",
+        "typescript",
+        "grid-index",
+        "polygon",
+        "circle"
+    ],
+    "author": "jagguCoder <ragnotrajagpreetsingh@gmail.com>",
+    "license": "MIT",
   "workspaces": 
   [
       "packages/*"
