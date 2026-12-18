@@ -1,0 +1,432 @@
+[
+  {
+    "pincode": "180001",
+    "officename": "Jammu HO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "HO",
+    "delivery": "Delivery",
+    "latitude": 32.6984722,
+    "longitude": 74.8575833
+  },
+  {
+    "pincode": "180002",
+    "officename": "Talab Tillo SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.722613,
+    "longitude": 74.837554
+  },
+  {
+    "pincode": "180003",
+    "officename": "Jammu Cantt SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.68929,
+    "longitude": 74.833106
+  },
+  {
+    "pincode": "180004",
+    "officename": "Gandhinagar HO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "HO",
+    "delivery": "Delivery",
+    "latitude": 32.6984722,
+    "longitude": 74.8575833
+  },
+  {
+    "pincode": "180005",
+    "officename": "Rehari Mohalla SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.744988,
+    "longitude": 74.850679
+  },
+  {
+    "pincode": "180006",
+    "officename": "New University Campus SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.71937,
+    "longitude": 74.868063
+  },
+  {
+    "pincode": "180007",
+    "officename": "Janipur SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.754262,
+    "longitude": 74.859485
+  },
+  {
+    "pincode": "180009",
+    "officename": "SKUASTCHATHA SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.652915,
+    "longitude": 74.807113
+  },
+  {
+    "pincode": "180010",
+    "officename": "Gangyal SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.668291,
+    "longitude": 74.866795
+  },
+  {
+    "pincode": "180011",
+    "officename": "Sainik Colony SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.672471,
+    "longitude": 74.912108
+  },
+  {
+    "pincode": "180012",
+    "officename": "Railway Station SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.705905,
+    "longitude": 74.879967
+  },
+  {
+    "pincode": "180013",
+    "officename": "Roopnagar Jammu Tawi SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.772311,
+    "longitude": 74.839821
+  },
+  {
+    "pincode": "180015",
+    "officename": "Chani Himat SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.692392,
+    "longitude": 74.894569
+  },
+  {
+    "pincode": "180016",
+    "officename": "Vinaik Bazar SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.730512,
+    "longitude": 74.867495
+  },
+  {
+    "pincode": "180017",
+    "officename": "Majeen SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.7513889,
+    "longitude": 74.9083333
+  },
+  {
+    "pincode": "180018",
+    "officename": "Udheywala SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.743578,
+    "longitude": 74.811964
+  },
+  {
+    "pincode": "180019",
+    "officename": "Sidhra Housing colony",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.72965,
+    "longitude": 74.80659
+  },
+  {
+    "pincode": "180020",
+    "officename": "TRIKUTA NAGAR",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.69575,
+    "longitude": 74.87556
+  },
+  {
+    "pincode": "181008",
+    "officename": "Raipur Satwari",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.692423,
+    "longitude": 74.82747
+  },
+  {
+    "pincode": "181101",
+    "officename": "Miran Sahib SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.644419,
+    "longitude": 74.815845
+  },
+  {
+    "pincode": "181102",
+    "officename": "RSPura SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.604899,
+    "longitude": 74.731531
+  },
+  {
+    "pincode": "181111",
+    "officename": "Dablehar SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.539529,
+    "longitude": 74.731734
+  },
+  {
+    "pincode": "181121",
+    "officename": "Paloura SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.755449,
+    "longitude": 74.824394
+  },
+  {
+    "pincode": "181122",
+    "officename": "Bhalwal SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.80948,
+    "longitude": 74.768445
+  },
+  {
+    "pincode": "181123",
+    "officename": "Bantalab SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.78435,
+    "longitude": 74.823703
+  },
+  {
+    "pincode": "181124",
+    "officename": "Bsf Camp Paloura SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.750648,
+    "longitude": 74.820327
+  },
+  {
+    "pincode": "181131",
+    "officename": "Arnia SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.519224,
+    "longitude": 74.799533
+  },
+  {
+    "pincode": "181132",
+    "officename": "Bishnah Adda SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.610819,
+    "longitude": 74.8549485
+  },
+  {
+    "pincode": "181134",
+    "officename": "AIIMS Vijaypur",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.564468,
+    "longitude": 75.0356005
+  },
+  {
+    "pincode": "181143",
+    "officename": "Gurah Salathia SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.6047778,
+    "longitude": 75.0431389
+  },
+  {
+    "pincode": "181152",
+    "officename": "Bathindi SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.710377,
+    "longitude": 74.906262
+  },
+  {
+    "pincode": "181201",
+    "officename": "Akhnoor SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.899524,
+    "longitude": 74.742485
+  },
+  {
+    "pincode": "181202",
+    "officename": "Jourian SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.8325278,
+    "longitude": 74.5769722
+  },
+  {
+    "pincode": "181203",
+    "officename": "Khour SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.602517,
+    "longitude": 74.808422
+  },
+  {
+    "pincode": "181204",
+    "officename": "Pallanwala SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.8403333,
+    "longitude": 74.4666667
+  },
+  {
+    "pincode": "181205",
+    "officename": "Muthi SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.75832,
+    "longitude": 74.814157
+  },
+  {
+    "pincode": "181206",
+    "officename": "Dumana SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.726602,
+    "longitude": 74.857026
+  },
+  {
+    "pincode": "181207",
+    "officename": "Pargwal SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.7989444,
+    "longitude": 74.6049167
+  },
+  {
+    "pincode": "181208",
+    "officename": "Bawa Talab",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.830701,
+    "longitude": 74.752616
+  },
+  {
+    "pincode": "181221",
+    "officename": "Kandoli Nagrota SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.796472,
+    "longitude": 74.915333
+  },
+  {
+    "pincode": "181224",
+    "officename": "Dansal SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.869956,
+    "longitude": 74.993933
+  },
+  {
+    "pincode": "184210",
+    "officename": "Nagrota Gujroo SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.644025,
+    "longitude": 75.391644
+  },
+  {
+    "pincode": "185154",
+    "officename": "Chowki Choura SO",
+    "district": "JAMMU",
+    "statename": "JAMMU AND KASHMIR",
+    "officetype": "SO",
+    "delivery": "Delivery",
+    "latitude": 32.74267,
+    "longitude": 74.846591
+  }
+]

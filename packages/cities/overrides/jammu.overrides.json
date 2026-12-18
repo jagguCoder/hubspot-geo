@@ -1,0 +1,20 @@
+{
+  "city": "Jammu",
+  "source": "india-pincodes.csv.csv",
+  "overrides": {
+    "180007": {
+      "pin": "180007",
+      "name": "Janipur SO",
+      "lat": 32.7333,
+      "lng": 74.85,
+      "reason": "Source coord lat 34.754262 is a digit typo (34.x, lng 74.x Jammu range); corrected to 32.7333, 74.85 per Jammu city overrides"
+    },
+    "181205": {
+      "pin": "181205",
+      "name": "Muthi SO",
+      "lat": 32.75,
+      "lng": 74.81,
+      "reason": "Source coord lat 34.75832 is a digit typo (34.x, lng 74.x Jammu range); corrected to 32.75, 74.81 per Jammu city overrides"
+    }
+  }
+}

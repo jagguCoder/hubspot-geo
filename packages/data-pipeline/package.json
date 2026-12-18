@@ -1,0 +1,24 @@
+{
+  "name": "@hubspot-geo/data-pipeline",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ETL pipeline: India Post pincodes -> Jammu city config.",
+  "type": "module",
+  "main": "scripts/generate-jammu-config.ts",
+  "scripts": {
+    "generate:jammu-raw": "tsx scripts/generate-jammu-config.ts",
+    "build:jammu-hubs": "tsx scripts/build-jammu-hubs.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@hubspot-geo/cities": "0.1.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.0",
+    "typescript": "^5.7.0",
+    "vitest": "^2.1.0"
+  }
+}

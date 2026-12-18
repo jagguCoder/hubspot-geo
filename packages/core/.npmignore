@@ -1,0 +1,9 @@
+tests/
+src/
+tsconfig.build.json
+tsconfig.json
+scripts/
+*.md
+!README.md
+LICENSE
+.gitignore

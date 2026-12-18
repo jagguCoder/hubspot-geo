@@ -1,0 +1,609 @@
+{
+  "city": "Jammu",
+  "country": "India",
+  "jammuCityOnly": true,
+  "hubs": [
+    {
+      "id": "180001",
+      "name": "Jammu HO",
+      "priority": 1,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.6984722,
+          "lng": 74.8575833
+        },
+        "radiusKm": 10
+      }
+    },
+    {
+      "id": "180002",
+      "name": "Talab Tillo SO",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.722613,
+          "lng": 74.837554
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "180003",
+      "name": "Jammu Cantt SO",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.68929,
+          "lng": 74.833106
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "180004",
+      "name": "Gandhinagar HO",
+      "priority": 1,
+      "active": false,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.6984722,
+          "lng": 74.8575833
+        },
+        "radiusKm": 10
+      }
+    },
+    {
+      "id": "180005",
+      "name": "Rehari Mohalla SO",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.744988,
+          "lng": 74.850679
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "180006",
+      "name": "New University Campus SO",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.71937,
+          "lng": 74.868063
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "180007",
+      "name": "Janipur SO",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.7333,
+          "lng": 74.85
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "180009",
+      "name": "SKUASTCHATHA SO",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.652915,
+          "lng": 74.807113
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "180010",
+      "name": "Gangyal SO",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.668291,
+          "lng": 74.866795
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "180011",
+      "name": "Sainik Colony SO",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.672471,
+          "lng": 74.912108
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "180012",
+      "name": "Railway Station SO",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.705905,
+          "lng": 74.879967
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "180013",
+      "name": "Roopnagar Jammu Tawi SO",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.772311,
+          "lng": 74.839821
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "180015",
+      "name": "Chani Himat SO",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.692392,
+          "lng": 74.894569
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "180016",
+      "name": "Vinaik Bazar SO",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.730512,
+          "lng": 74.867495
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "180017",
+      "name": "Majeen SO",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.7513889,
+          "lng": 74.9083333
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "180018",
+      "name": "Udheywala SO",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.743578,
+          "lng": 74.811964
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "180019",
+      "name": "Sidhra Housing colony",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.72965,
+          "lng": 74.80659
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "180020",
+      "name": "TRIKUTA NAGAR",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.69575,
+          "lng": 74.87556
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "181008",
+      "name": "Raipur Satwari",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.692423,
+          "lng": 74.82747
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "181101",
+      "name": "Miran Sahib SO",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.644419,
+          "lng": 74.815845
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "181102",
+      "name": "RSPura SO",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.604899,
+          "lng": 74.731531
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "181111",
+      "name": "Dablehar SO",
+      "priority": 2,
+      "active": false,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.539529,
+          "lng": 74.731734
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "181121",
+      "name": "Paloura SO",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.755449,
+          "lng": 74.824394
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "181122",
+      "name": "Bhalwal SO",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.80948,
+          "lng": 74.768445
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "181123",
+      "name": "Bantalab SO",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.78435,
+          "lng": 74.823703
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "181124",
+      "name": "Bsf Camp Paloura SO",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.750648,
+          "lng": 74.820327
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "181131",
+      "name": "Arnia SO",
+      "priority": 2,
+      "active": false,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.519224,
+          "lng": 74.799533
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "181132",
+      "name": "Bishnah Adda SO",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.610819,
+          "lng": 74.8549485
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "181134",
+      "name": "AIIMS Vijaypur",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.564468,
+          "lng": 75.0356005
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "181143",
+      "name": "Gurah Salathia SO",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.6047778,
+          "lng": 75.0431389
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "181152",
+      "name": "Bathindi SO",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.710377,
+          "lng": 74.906262
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "181201",
+      "name": "Akhnoor SO",
+      "priority": 2,
+      "active": false,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.899524,
+          "lng": 74.742485
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "181202",
+      "name": "Jourian SO",
+      "priority": 2,
+      "active": false,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.8325278,
+          "lng": 74.5769722
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "181203",
+      "name": "Khour SO",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.602517,
+          "lng": 74.808422
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "181204",
+      "name": "Pallanwala SO",
+      "priority": 2,
+      "active": false,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.8403333,
+          "lng": 74.4666667
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "181205",
+      "name": "Muthi SO",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.75,
+          "lng": 74.81
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "181206",
+      "name": "Dumana SO",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.726602,
+          "lng": 74.857026
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "181207",
+      "name": "Pargwal SO",
+      "priority": 2,
+      "active": false,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.7989444,
+          "lng": 74.6049167
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "181208",
+      "name": "Bawa Talab",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.830701,
+          "lng": 74.752616
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "181221",
+      "name": "Kandoli Nagrota SO",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.796472,
+          "lng": 74.915333
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "181224",
+      "name": "Dansal SO",
+      "priority": 2,
+      "active": false,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.869956,
+          "lng": 74.993933
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "184210",
+      "name": "Nagrota Gujroo SO",
+      "priority": 2,
+      "active": false,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.644025,
+          "lng": 75.391644
+        },
+        "radiusKm": 7
+      }
+    },
+    {
+      "id": "185154",
+      "name": "Chowki Choura SO",
+      "priority": 2,
+      "active": true,
+      "shape": {
+        "type": "circle",
+        "center": {
+          "lat": 32.74267,
+          "lng": 74.846591
+        },
+        "radiusKm": 7
+      }
+    }
+  ]
+}

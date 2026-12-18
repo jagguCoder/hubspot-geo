@@ -1,0 +1,30 @@
+{
+    "name": "hubspot-geo",
+    "version": "0.1.0",
+    "private": true,
+    "description": "India-first HubSpot Geo monorepo (Jammu MVP)",
+  "workspaces": 
+  [
+      "packages/*"
+  ],
+    "scripts": 
+    {
+        "test": "vitest run",
+        "typecheck": "tsc --noEmit",
+        "etl:jammu:raw": "tsx packages/data-pipeline/scripts/generate-jammu-config.ts",
+        "etl:jammu:hubs": "tsx packages/data-pipeline/scripts/build-jammu-hubs.ts",
+        "etl:jammu": "npm run etl:jammu:raw && npm run etl:jammu:hubs",
+        "bundle:jammu": "tsx packages/data-pipeline/scripts/build-bundles.ts",
+        "bundle:all": "npm run bundle:jammu",
+        "build:web": "npm run build --workspace=apps/web",
+        "verify:pack": "cd packages/core && npm pack --dry-run 2>&1 | head -40"
+    },
+    "devDependencies": 
+    {
+        "fastify": "^4.29.0",
+        "typescript": "^5.7.0",
+        "vitest": "^2.1.0",
+        "zod": "^3.24.0",
+        "tsx": "^4.23.0"
+    }
+}

@@ -1,0 +1,36 @@
+{
+  "city": "Jammu",
+  "country": "India",
+  "hubs": [
+    {
+      "id": "jammu-central",
+      "name": "Jammu Central",
+      "priority": 1,
+      "shape": {
+        "type": "circle",
+        "center": { "lat": 32.7266, "lng": 74.8610 },
+        "radiusKm": 5
+      }
+    },
+    {
+      "id": "jammu-north",
+      "name": "Jammu North",
+      "priority": 2,
+      "shape": {
+        "type": "polygon",
+        "geojson": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [74.8500, 32.7400],
+              [74.8800, 32.7400],
+              [74.8800, 32.7600],
+              [74.8500, 32.7600],
+              [74.8500, 32.7400]
+            ]
+          ]
+        }
+      }
+    }
+  ]
+}

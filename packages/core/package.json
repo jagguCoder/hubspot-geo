@@ -1,0 +1,32 @@
+{
+  "name": "@hubspot-geo/core",
+  "version": "0.1.0",
+  "description": "Pure TypeScript geospatial serviceability library. Zero runtime dependencies.",
+  "license": "MIT",
+  "keywords": ["geospatial", "serviceability", "hub", "resolve", "haversine", "h3", "grid"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Kilo-Org/kilocode.git",
+    "directory": "packages/core"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json && node scripts/postbuild.cjs",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vitest": "^2.1.0"
+  }
+}
