@@ -58,4 +58,6 @@ function runBuildBundles(): void {
   console.log('bundle written to:', OUT_PATH);
 }
 
-runBuildBundles();
+if (import.meta.main) {
+  runBuildBundles();
+}

@@ -278,4 +278,6 @@ export function runGenerateJammuRaw(): void {
   console.log('HO:', stats.hoCount, 'SO:', stats.soCount, 'BO:', stats.boCount);
 }
 
-runGenerateJammuRaw();
+if (import.meta.main) {
+  runGenerateJammuRaw();
+}
