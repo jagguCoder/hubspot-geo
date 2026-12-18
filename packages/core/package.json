@@ -6,7 +6,7 @@
   "keywords": ["geospatial", "serviceability", "hub", "resolve", "haversine", "h3", "grid"],
   "repository": {
     "type": "git",
-    "url": "https://github.com/Kilo-Org/kilocode.git",
+    "url": "https://github.com/jagguCoder/hubspot-geo.git",
     "directory": "packages/core"
   },
   "type": "module",
