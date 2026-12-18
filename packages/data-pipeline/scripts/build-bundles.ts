@@ -4,7 +4,7 @@ import {
   buildBundle,
   shapeFromBundle,
   type BundleInputHub,
-} from '@hubspot-geo/core';
+} from '@votax572002/hubspot-geo-core';
 import { loadCityConfig } from '@hubspot-geo/cities';
 
 const ROOT = path.resolve(process.cwd(), 'packages');

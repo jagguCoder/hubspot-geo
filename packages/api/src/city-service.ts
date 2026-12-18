@@ -10,7 +10,7 @@ import {
   type BundleShape,
   type HubId,
   type Point,
-} from '@hubspot-geo/core';
+} from '@votax572002/hubspot-geo-core';
 import { loadCityConfig, type CityConfig } from '@hubspot-geo/cities';
 
 export const ResolveBodySchema = z.object({

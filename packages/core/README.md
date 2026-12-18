@@ -1,17 +1,17 @@
-# @hubspot-geo/core
+# @votax572002/hubspot-geo-core
 
 Pure TypeScript geospatial serviceability library. Zero runtime dependencies. Framework-agnostic — works for dark stores, cabs, restaurants, service areas, or any hub/zone geometry.
 
 ## Install
 
 ```bash
-npm install @hubspot-geo/core
+npm install @votax572002/hubspot-geo-core
 ```
 
 ## Quickstart
 
 ```ts
-import { CircleShape, GridIndex, HubRegistry, haversineDistance } from '@hubspot-geo/core';
+import { CircleShape, GridIndex, HubRegistry, haversineDistance } from '@votax572002/hubspot-geo-core';
 
 const jammu = { lat: 32.7266, lng: 74.8610 };
 
@@ -32,7 +32,7 @@ const res = registry.resolve({ lat: 32.7266, lng: 74.8570 });
 Precompute a bundle server-side, then load it client-side for ~1ms local resolve with no server round-trip:
 
 ```ts
-import { buildBundle, loadBundle, loadBundleFromUrl } from '@hubspot-geo/core';
+import { buildBundle, loadBundle, loadBundleFromUrl } from '@votax572002/hubspot-geo-core';
 
 // Server-side: build once
 const bundle = buildBundle('jammu', hubs);

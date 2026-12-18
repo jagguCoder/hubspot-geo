@@ -32,4 +32,4 @@ jobs:
         run: npm run bundle:jammu
 
       - name: Build core package (dist)
-        run: npm run build --workspace=@hubspot-geo/core
+        run: npm run build --workspace=@votax572002/hubspot-geo-core

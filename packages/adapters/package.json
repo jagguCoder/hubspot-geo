@@ -13,7 +13,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@hubspot-geo/core": "0.1.0",
+    "@votax572002/hubspot-geo-core": "0.1.0",
     "@hubspot-geo/cities": "0.1.0"
   },
   "devDependencies": {

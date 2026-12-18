@@ -5,7 +5,7 @@ import {
   HubSource,
   shapeFromBundle,
   type BundleShape,
-} from '@hubspot-geo/core';
+} from '@votax572002/hubspot-geo-core';
 import { loadCityConfig, type CityConfig } from '@hubspot-geo/cities';
 
 function hubShapeFromConfig(shape: CityConfig['hubs'][number]['shape']): BundleShape {

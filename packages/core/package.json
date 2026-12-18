@@ -1,5 +1,5 @@
 {
-  "name": "@hubspot-geo/core",
+  "name": "@votax572002/hubspot-geo-core",
   "version": "0.1.0",
   "description": "Pure TypeScript geospatial serviceability library. Zero runtime dependencies.",
   "license": "MIT",

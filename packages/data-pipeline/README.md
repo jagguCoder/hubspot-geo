@@ -72,7 +72,7 @@ npm run etl:jammu   # → packages/data-pipeline/generated/jammu-raw.json
 npm run etl:jammu:hubs  # → packages/cities/generated/jammu.json (Zod-validated)
 ```
 
-For any city, after generating the raw JSON, run `npm run bundle:jammu` (adapted) or `buildBundle()` from `@hubspot-geo/core` to produce a precomputed bundle.
+For any city, after generating the raw JSON, run `npm run bundle:jammu` (adapted) or `buildBundle()` from `@votax572002/hubspot-geo-core` to produce a precomputed bundle.
 
 No core code changes needed — city configs are data, not code.
 

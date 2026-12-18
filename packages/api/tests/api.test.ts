@@ -3,7 +3,7 @@ import { buildApp } from '../src/index';
 import { readFileSync } from 'fs';
 import { join } from 'path';
 import { loadCityConfig } from '@hubspot-geo/cities';
-import { buildBundle, loadBundle } from '@hubspot-geo/core';
+import { buildBundle, loadBundle } from '@votax572002/hubspot-geo-core';
 
 const JAMMU_CONFIG = loadCityConfig(
   JSON.parse(readFileSync(join(process.cwd(), 'packages/cities/generated/jammu.json'), 'utf8'))

@@ -25,7 +25,7 @@ Inactive hubs (`active: false`) are never indexed and never match.
 ## Quickstart A — Library (bring your own hubs)
 
 ```ts
-import { CircleShape, GridIndex, HubRegistry } from '@hubspot-geo/core';
+import { CircleShape, GridIndex, HubRegistry } from '@votax572002/hubspot-geo-core';
 
 const hubs = [
   { id: 'hub-a', shape: new CircleShape({ lat: 32.7266, lng: 74.8610 }, 10), priority: 1, active: true },
@@ -47,7 +47,7 @@ npm run bundle:jammu   # → packages/cities/generated/jammu.bundle.json (~20KB)
 Client-side (load from CDN, resolve locally):
 
 ```ts
-import { loadBundleFromUrl } from '@hubspot-geo/core';
+import { loadBundleFromUrl } from '@votax572002/hubspot-geo-core';
 
 const { registry, version } = await loadBundleFromUrl(
   'https://cdn.example.com/jammu.bundle.json'
@@ -83,7 +83,7 @@ Mark hubs `active: false` for areas outside your current service scope (e.g., di
 
 | Package | Purpose |
 |---------|---------|
-| `@hubspot-geo/core` | Core library — shapes, grid index, registry, bundles |
+| `@votax572002/hubspot-geo-core` | Core library — shapes, grid index, registry, bundles |
 | `@hubspot-geo/api` | Optional Fastify REST wrapper |
 | `@hubspot-geo/adapters` | HubSource adapters (e.g., JSON file source) |
 | `@hubspot-geo/data-pipeline` | ETL: India Post CSV → city config → bundle |
